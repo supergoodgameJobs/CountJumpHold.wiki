@@ -1,4 +1,4 @@
-CountJumpHold fall collects data
+CountJumpHold collects data
 
 Statistical game mode selection data and game props usage data
 
